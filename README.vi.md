@@ -54,6 +54,7 @@ Chi tiết nguồn và lưu ý: [`data/README.md`](data/README.md).
 - [Sở GDCK TP.HCM (HOSE)](https://www.hsx.vn) — niêm yết, chỉ số, công bố thông tin.
 - [Sở GDCK Hà Nội (HNX)](https://www.hnx.vn) — dữ liệu thị trường HNX/UPCoM.
 - [vnstock (Python)](https://github.com/thinh-vu/vnstock) — thư viện Python lấy dữ liệu chứng khoán Việt Nam.
+- [Quét QR — 55 mã BIN ngân hàng Việt Nam & API VietQR miễn phí](https://quet-qr.com/api-vietqr) — API công khai không cần key (JSON/SVG) và bảng tra cứu tải JSON/CSV 55 ngân hàng & ví chuẩn NAPAS 247 (cập nhật MBV, Vikki, LPBank, BVBank).
 
 ## Dữ liệu không gian
 
@@ -90,6 +91,7 @@ Chi tiết nguồn và lưu ý: [`data/README.md`](data/README.md).
 - [underthesea](https://github.com/undertheseanlp/underthesea) / [pyvi](https://github.com/trungtv/pyvi) — xử lý văn bản tiếng Việt.
 - [inflation-crawler](https://github.com/sophie-nguyenthuthuy/data-engineering/tree/main/inflation-crawler) — crawler CPI/lạm phát VN → DuckDB → FastAPI (thuộc monorepo DE của mình).
 - [savings-rate-engine](https://github.com/sophie-nguyenthuthuy/data-engineering/tree/main/savings-rate-engine) — thu thập & chuẩn hóa lãi suất tiết kiệm ngân hàng VN.
+- [vietnam-bank-bin-vietqr](https://github.com/mikamokedo1/vietnam-bank-bin-vietqr) — thư viện JS/TS ESM không phụ thuộc gói ngoài & bộ dữ liệu MIT 55 mã BIN ngân hàng Việt Nam (JSON/CSV).
 
 ## Lưu ý khi làm việc với dữ liệu Việt Nam
 
