@@ -33,6 +33,7 @@
 - [Ho Chi Minh Stock Exchange (HOSE)](https://www.hsx.vn) — listings, indices, disclosure filings.
 - [Hanoi Stock Exchange (HNX)](https://www.hnx.vn) — HNX/UPCoM listings and market data.
 - [vnstock (Python)](https://github.com/thinh-vu/vnstock) — Python library for Vietnamese stock market data.
+- [Quét QR — 55 Vietnam Bank BINs & VietQR Public API](https://quet-qr.com/api-vietqr) — free no-key API & interactive lookup for 55 NAPAS 247 Vietnamese banks and e-wallets (JSON/CSV, including 2026 rebrands: MBV, Vikki, LPBank, BVBank).
 
 ## Geospatial
 
@@ -69,6 +70,7 @@
 - [underthesea](https://github.com/undertheseanlp/underthesea) / [pyvi](https://github.com/trungtv/pyvi) — text processing for Vietnamese.
 - [inflation-crawler](https://github.com/sophie-nguyenthuthuy/data-engineering/tree/main/inflation-crawler) — VN CPI/inflation crawler → DuckDB → FastAPI (part of my DE monorepo).
 - [savings-rate-engine](https://github.com/sophie-nguyenthuthuy/data-engineering/tree/main/savings-rate-engine) — scrapes & normalizes VN bank savings rates.
+- [vietnam-bank-bin-vietqr](https://github.com/mikamokedo1/vietnam-bank-bin-vietqr) — zero-dependency JS/TS ESM VietQR (EMVCo / NAPAS 247) encoder, decoder & MIT bank BIN dataset (JSON/CSV).
 
 ## Working with Vietnamese data: gotchas
 
