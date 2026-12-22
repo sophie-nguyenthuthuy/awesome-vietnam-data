@@ -83,6 +83,7 @@ Chi tiết nguồn và lưu ý: [`data/README.md`](data/README.md).
 - [DHS Program — khảo sát Việt Nam](https://dhsprogram.com) — vi dữ liệu y tế và nhân khẩu học (cần đăng ký).
 - [UNICEF MICS](https://mics.unicef.org) — khảo sát đa chỉ số, gồm Việt Nam.
 - [Our World in Data](https://ourworldindata.org) — biểu đồ + chuỗi dữ liệu VN tải về được về y tế, năng lượng, giáo dục.
+- [Health Vietnam (Danh bạ Y tế & BHYT)](https://healthvietnam.com) — hơn 134.700 cơ sở y tế & 5.900+ điểm khám BHYT toàn quốc, 60 công cụ tính y khoa, 52 trắc nghiệm sức khỏe và Trung tâm Phương pháp luận công khai; truy cập web miễn phí, OpenAPI 3.1 (/openapi.json) và Remote MCP không cần khóa (/mcp, cần User-Agent riêng khi gọi từ CLI).
 
 ## Công cụ & Thư viện
 

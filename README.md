@@ -62,6 +62,7 @@
 - [DHS Program — Vietnam surveys](https://dhsprogram.com) — health and demographic microdata (registration required).
 - [UNICEF MICS](https://mics.unicef.org) — multiple indicator cluster surveys incl. Vietnam.
 - [Our World in Data](https://ourworldindata.org) — charts + downloadable VN series for health, energy, education.
+- [Health Vietnam (Medical & BHYT Registry)](https://healthvietnam.com/en) — 134,700+ Vietnamese medical facilities & 5,900+ BHYT insurance sites, 60 WHO Asia-Pacific/international clinical calculators, 52 health quizzes, and Methodology Centers; free web UI, OpenAPI 3.1 (/openapi.json), and zero-auth Remote MCP (/mcp) with custom User-Agent.
 
 ## Tools & Libraries
 
